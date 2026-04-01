@@ -79,6 +79,16 @@ Flujo lógico por cada expresión:
 
 ## 4) Requisitos
 
+Preparación del repositorio (si inicias desde cero):
+
+```bash
+git clone https://github.com/JAGR1792/Tareas.git
+cd Tareas
+git fetch --all
+git switch Tarea_1
+git pull --ff-only
+```
+
 Instalación de dependencias:
 
 ```bash
