@@ -82,10 +82,8 @@ Flujo lógico por cada expresión:
 Preparación del repositorio (si inicias desde cero):
 
 ```bash
-git clone https://github.com/JAGR1792/Tareas.git
-cd Tareas
-git fetch --all
-git switch Tarea_1
+git clone https://github.com/JAGR1792/Tarea_1.git
+cd Tarea_1
 git pull --ff-only
 ```
 
